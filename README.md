@@ -1,4 +1,4 @@
-#SuperMarket Grocery Sales Dashboard
+#SuperMart Grocery Sales Dashboard
 ** Student:**[JAYA SUHANE] | **Tools Used:**{EXCEL]
 
 
